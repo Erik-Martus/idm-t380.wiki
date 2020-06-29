@@ -1,1 +1,5 @@
-Welcome to the idm-t380 wiki!
+# IDM T380 Red Team
+
+## Weekly Status Reports
+
+[Week 01 Status Report](files/
