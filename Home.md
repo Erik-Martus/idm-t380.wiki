@@ -3,3 +3,4 @@
 ## Weekly Status Reports
 
 [Week 01 Status Report](https://github.com/Erik-Martus/idm-t380/blob/master/files/Project-Status-Report-week01.pdf "Week one status report PDF")
+[Week 02 Status Report](https://github.com/Erik-Martus/idm-t380/blob/master/files/Project-Status-Report-week02.pdf "Week two status report PDF")
